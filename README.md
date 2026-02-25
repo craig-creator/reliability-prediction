@@ -123,6 +123,30 @@ See `example_bom.csv` for a sample BOM file that demonstrates the expected forma
 - Assembly failure rates are calculated as the sum of their child components' failure rates.
 - The Reliability Block Diagram shows serial relationships between assemblies (all must function for system success).
 
+## Deployment
+
+This app can be deployed to various platforms. See [DEPLOYMENT.md](DEPLOYMENT.md) for detailed instructions.
+
+### Quick Deploy to Streamlit Cloud (Recommended)
+
+1. Push your code to GitHub (already done ✅)
+2. Go to [Streamlit Cloud](https://streamlit.io/cloud)
+3. Sign in with GitHub
+4. Click "New app" → Select your repository
+5. Set main file to `app.py`
+6. Click "Deploy"
+
+Your app will be live in minutes!
+
+### Docker Deployment
+
+```bash
+docker build -t reliability-prediction .
+docker run -p 8501:8501 reliability-prediction
+```
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for more deployment options.
+
 ## License
 
 This tool is provided as-is for reliability prediction purposes.
