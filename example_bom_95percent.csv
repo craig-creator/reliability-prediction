@@ -1,0 +1,55 @@
+Level,Item_Name,Part_Number,Quantity,Category,Environment,Temp_C,Method,Parent
+1,Main System,SYS-002,1,Assembly,GB,40,I,
+2,Power Supply Module,PSU-100,1,Assembly,GB,45,I,Main System
+3,Transformer,TRF-PSU,2,Transformer,GB,45,I,Power Supply Module
+3,Capacitor Electrolytic,CAP-PSU-1,8,Capacitor Electrolytic,GB,45,I,Power Supply Module
+3,Capacitor Ceramic,CAP-PSU-2,12,Capacitor Ceramic,GB,45,I,Power Supply Module
+3,Resistor Fixed,RES-PSU,20,Resistor Fixed,GB,45,I,Power Supply Module
+3,Diode,DIODE-PSU,6,Diode,GB,45,I,Power Supply Module
+3,Inductor,IND-PSU,4,Inductor,GB,45,I,Power Supply Module
+2,Main Processing Module,CPU-200,1,Assembly,GB,50,I,Main System
+3,Microprocessor,IC-CPU-1,4,Microcircuit,GB,50,I,Main Processing Module
+3,Microcircuit,IC-CPU-2,8,Microcircuit,GB,50,I,Main Processing Module
+3,Capacitor Ceramic,CAP-CPU,40,Capacitor Ceramic,GB,50,I,Main Processing Module
+3,Resistor Fixed,RES-CPU,50,Resistor Fixed,GB,50,I,Main Processing Module
+3,Crystal,XTAL-CPU,3,Crystal,GB,50,I,Main Processing Module
+3,Connector,CONN-CPU,5,Connector,GB,50,I,Main Processing Module
+2,Memory Module,MEM-300,1,Assembly,GB,45,I,Main System
+3,Microcircuit,IC-MEM,12,Microcircuit,GB,45,I,Memory Module
+3,Capacitor Ceramic,CAP-MEM,30,Capacitor Ceramic,GB,45,I,Memory Module
+3,Resistor Fixed,RES-MEM,40,Resistor Fixed,GB,45,I,Memory Module
+2,I/O Interface Module,IO-400,1,Assembly,GB,40,I,Main System
+3,Connector,CONN-IO-1,12,Connector,GB,40,I,I/O Interface Module
+3,Connector,CONN-IO-2,8,Connector,GB,40,I,I/O Interface Module
+3,Switch,SW-IO,5,Switch,GB,40,I,I/O Interface Module
+3,Relay,RLY-IO,6,Relay,GB,40,I,I/O Interface Module
+3,Transistor,TRANS-IO,10,Transistor,GB,40,I,I/O Interface Module
+3,Diode,DIODE-IO,15,Diode,GB,40,I,I/O Interface Module
+3,Resistor Fixed,RES-IO,25,Resistor Fixed,GB,40,I,I/O Interface Module
+2,Communication Module,COMM-500,1,Assembly,GB,40,II,Main System
+3,Microcircuit,IC-COMM-1,2,Microcircuit,GB,40,II,Communication Module
+3,Microcircuit,IC-COMM-2,1,Microcircuit,GB,40,II,Communication Module
+3,Crystal,XTAL-COMM,2,Crystal,GB,40,II,Communication Module
+3,Capacitor Ceramic,CAP-COMM,18,Capacitor Ceramic,GB,40,II,Communication Module
+3,Resistor Fixed,RES-COMM,22,Resistor Fixed,GB,40,II,Communication Module
+3,Connector,CONN-COMM,2,Connector,GB,40,II,Communication Module
+2,Display Module,DISP-600,1,Assembly,GB,35,I,Main System
+3,Microcircuit,IC-DISP,2,Microcircuit,GB,35,I,Display Module
+3,Connector,CONN-DISP,4,Connector,GB,35,I,Display Module
+3,Capacitor Ceramic,CAP-DISP,15,Capacitor Ceramic,GB,35,I,Display Module
+3,Resistor Fixed,RES-DISP,20,Resistor Fixed,GB,35,I,Display Module
+2,Sensor Module,SENS-700,1,Assembly,GB,40,I,Main System
+3,Microcircuit,IC-SENS,3,Microcircuit,GB,40,I,Sensor Module
+3,Relay,RLY-SENS,4,Relay,GB,40,I,Sensor Module
+3,Connector,CONN-SENS,6,Connector,GB,40,I,Sensor Module
+3,Capacitor Ceramic,CAP-SENS,20,Capacitor Ceramic,GB,40,I,Sensor Module
+3,Resistor Fixed,RES-SENS,30,Resistor Fixed,GB,40,I,Sensor Module
+3,Transistor,TRANS-SENS,8,Transistor,GB,40,I,Sensor Module
+3,Diode,DIODE-SENS,12,Diode,GB,40,I,Sensor Module
+3,Inductor,IND-SENS,5,Inductor,GB,40,I,Sensor Module
+2,Backup Power Module,BKP-800,1,Assembly,GB,45,I,Main System
+3,Relay,RLY-BKP,8,Relay,GB,45,I,Backup Power Module
+3,Capacitor Electrolytic,CAP-BKP,6,Capacitor Electrolytic,GB,45,I,Backup Power Module
+3,Transformer,TRF-BKP,1,Transformer,GB,45,I,Backup Power Module
+3,Microcircuit,IC-BKP,2,Microcircuit,GB,45,I,Backup Power Module
+3,Resistor Fixed,RES-BKP,15,Resistor Fixed,GB,45,I,Backup Power Module

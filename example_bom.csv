@@ -1,0 +1,19 @@
+Level,Item_Name,Part_Number,Quantity,Category,Environment,Temp_C,Method,Parent
+1,Main System,SYS-001,1,Assembly,GB,40,I,
+2,Power Module,PWR-100,1,Assembly,GB,45,I,Main System
+3,Capacitor,CAP-01,4,Capacitor Ceramic,GB,45,I,Power Module
+3,Resistor,RES-01,10,Resistor Fixed,GB,45,I,Power Module
+3,Transformer,TRF-01,1,Transformer,GB,45,I,Power Module
+2,Control Board,PCB-200,1,Assembly,GB,40,I,Main System
+3,Microprocessor,IC-99,1,Microcircuit,GB,50,I,Control Board
+3,Capacitor,CAP-02,8,Capacitor Ceramic,GB,40,I,Control Board
+3,Resistor,RES-02,15,Resistor Fixed,GB,40,I,Control Board
+3,Connector,CONN-01,2,Connector,GB,40,I,Control Board
+2,Display Module,DISP-300,1,Assembly,GB,35,I,Main System
+3,Microcircuit,IC-DISP,1,Microcircuit,GB,35,I,Display Module
+3,Connector,CONN-02,1,Connector,GB,35,I,Display Module
+2,Communication Module,COMM-400,1,Assembly,GB,40,II,Main System
+3,Microcircuit,IC-COMM,1,Microcircuit,GB,40,II,Communication Module
+3,Crystal,XTAL-01,1,Crystal,GB,40,II,Communication Module
+3,Capacitor,CAP-03,6,Capacitor Ceramic,GB,40,II,Communication Module
+3,Resistor,RES-03,12,Resistor Fixed,GB,40,II,Communication Module
